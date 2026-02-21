@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dubai: Səhra Üzərindəki Möcüzə | Professional Guide</title>
+    <link rel="shortcut icon" href="arap.png" type="image/x-icon">
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --gold: #c5a059;
+            --dark-gold: #a67c00;
+            --night: #0a0a0a;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.8;
+            color: #333;
+            scroll-behavior: smooth;
+        }
+
+        h1, h2, h3, .navbar-brand {
+            font-family: 'Playfair Display', serif;
+        }
+
+        /* Navbar */
+        .navbar {
+            background-color: rgba(10, 10, 10, 0.95) !important;
+            padding: 15px 0;
+            border-bottom: 2px solid var(--gold);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                        url('https://images.unsplash.com/photo-1512453979798-5ea266f8880c?q=80&w=2070');
+            background-attachment: fixed;
+            background-size: cover;
+            background-position: center;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            color: white;
+        }
+
+        /* Section Styling */
+        .section-title {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+        .section-title h2 {
+            font-size: 3rem;
+            font-weight: 700;
+            position: relative;
+            display: inline-block;
+            padding-bottom: 10px;
+        }
+        .section-title h2::after {
+            content: '';
+            position: absolute;
+            width: 60%;
+            height: 3px;
+            background: var(--gold);
+            bottom: 0;
+            left: 20%;
+        }
+
+        /* Custom Cards */
+        .card-custom {
+            border: none;
+            border-radius: 0;
+            transition: 0.5s;
+            background: #fff;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+        }
+        .card-custom:hover {
+            transform: translateY(-15px);
+            box-shadow: 0 20px 40px rgba(197, 160, 89, 0.2);
+        }
+
+        /* Wealth Stats Section */
+        .wealth-banner {
+            background-color: var(--night);
+            color: white;
+            padding: 80px 0;
+        }
+        .stat-box {
+            border-right: 1px solid #333;
+        }
+        .stat-box:last-child { border: none; }
+
+        /* Accordion Custom */
+        .accordion-button:not(.collapsed) {
+            background-color: var(--gold);
+            color: white;
+        }
+
+        footer {
+            background: var(--night);
+            color: #888;
+            padding: 50px 0;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand fs-3 fw-bold" href="#"><span style="color: var(--gold);">DUBAI</span> PLATINUM</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav ms-auto text-uppercase small fw-bold">
+                    <li class="nav-item"><a class="nav-link px-3" href="#home">Ana Səhifə</a></li>
+                    <li class="nav-item"><a class="nav-link px-3" href="#history">Tarix</a></li>
+                    <li class="nav-item"><a class="nav-link px-3" href="#places">Məkanlar</a></li>
+                    <li class="nav-item"><a class="nav-link px-3" href="#wealth">Zənginlik</a></li>
+                    <li class="nav-item"><a class="nav-link px-3" href="#faq">FAQ</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header id="home" class="hero text-center">
+        <div class="container">
+            <h1 class="display-1 fw-bold mb-4">Mükəmməlliyin Ünvanı</h1>
+            <p class="lead fs-3 mb-5 fw-light">Səhranın qumundan dünyanın ən hündür zirvələrinə uzanan bir hekayə.</p>
+            <div class="d-flex justify-content-center gap-3">
+                <a href="#places" class="btn btn-warning btn-lg px-5 py-3 border-0" style="background: var(--gold);">Kəşfə Başla</a>
+                <a href="#wealth" class="btn btn-outline-light btn-lg px-5 py-3">Zənginliyi Gör</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="history" class="py-5 bg-light">
+        <div class="container">
+            <div class="row align-items: center;">
+                <div class="col-lg-6">
+                    <img src="dubay.jpg" class="img-fluid shadow-lg rounded" alt="Old Dubai">
+                </div>
+                <div class="col-lg-6 ps-lg-5">
+                    <div class="section-title text-start mb-4">
+                        <h2 class="fs-1">Balıqçı Kəndindən Metropola</h2>
+                    </div>
+                    <p>Cəmi 50 il əvvəl Dubay kiçik bir balıqçı və mirvari toplama mərkəzi idi. Lakin Şeyx Rəşid bin Səid Əl Maktumun uzaqgörən siyasəti sayəsində bu torpaqlar dünyanın iqtisadi mərkəzinə çevrildi.</p>
+                    <p>Birləşmiş Ərəb Əmirliklərinin qurulması ilə Dubay neft gəlirlərini turizm və texnologiyaya yatıraraq, gələcəyin şəhərini qurdu. Bu gün Dubay sadəcə binalardan ibarət deyil, o, imkansızın mümkün olduğu yerdir.</p>
+                    <button class="btn btn-dark" type="button" data-bs-toggle="collapse" data-bs-target="#moreHistory">Daha Çox Oxu</button>
+                    
+                    <div class="collapse mt-3" id="moreHistory">
+                        <div class="p-3 border-start border-4 border-warning bg-white">
+                            Dubayın iqtisadiyyatı artıq tək neftdən asılı deyil. Turizm, aviasiya, daşınmaz əmlak və maliyyə xidmətləri ÜDM-in böyük hissəsini təşkil edir. Şəhər həm də dünyanın ən böyük süni limanlarından biri olan Cebel Ali-yə ev sahibliyi edir.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="places" class="py-5">
+        <div class="container">
+            <div class="section-title">
+                <h2>Görməli Olduğunuz 3 Möcüzə</h2>
+                <p class="text-muted">Hər biri mühəndislik və lüksün zirvəsidir</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <div class="card card-custom h-100">
+                        <img src="https://images.unsplash.com/photo-1489516408517-0c0a15662682?q=80&w=1974" class="card-img-top" alt="Burj Al Arab">
+                        <div class="card-body">
+                            <h4 class="fw-bold">Burj Al Arab</h4>
+                            <p class="text-muted small">Yelkən formalı bu bina dünyanın ilk 7 ulduzlu oteli kimi tanınır. Süni ada üzərində ucalan bu lüks simvolu qızıl örtüklü interyeri ilə məşhurdur.</p>
+                            <a href="https://www.booking.com/city/ae/dubai.html?aid=303948;label=dubai-Oqf7zPgeu1AlNUZ1s7kpYgS392850266847:pl:ta:p1:p2:ac:ap:neg:fi:tikwd-93770714:lp1000998:li:dec:dm:ppccp=UmFuZG9tSVYkc2RlIyh9Yf5EcukO1MOGLSSAuId8ToA;ws=&gad_source=1&gad_campaignid=11390961&gbraid=0AAAAAD_Ls1JyUe1wllgthfWaLdjnCLuC_&gclid=CjwKCAiAzOXMBhASEiwAe14SadEAEKdYm5ZjGM6UQeKR-zCh9d9EP8-6ENHNSM4aS-riv7K1591raRoCWgsQAvD_BwE" class="text-gold fw-bold text-decoration-none" style="color: var(--gold);">Rezervasiya &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="card card-custom h-100">
+                        <img src="https://images.unsplash.com/photo-1582672060674-bc2bd808a8b5?q=80&w=1935" class="card-img-top" alt="Museum of Future">
+                        <div class="card-body">
+                            <h4 class="fw-bold">Gələcəyin Muzeyi</h4>
+                            <p class="text-muted small">Dünyanın ən gözəl binası seçilən bu tikili 2071-ci ilin texnologiyalarını nümayiş etdirir. Üzərindəki ərəb xəttatlığı binanın ruhudur.</p>
+                            <a href="https://www.azal.az/az/?AdId=777639615020&AdGroupId=184874165925&keyword=azal&matchtype=p&device=c&devicemodel=&loc=1000998&network=g&place=&campaignid=23081344968&platform=google&gad_source=1&gad_campaignid=23081344968&gbraid=0AAAAADx16fCS6qVMYio5xBG1baGPXGaNA&gclid=CjwKCAiAzOXMBhASEiwAe14SaSzckwAhygPGSoRGmO0PbXRKqW9iaMXROcH8uBtCxjd3QmtpqMV-aRoCMhQQAvD_BwE" class="text-gold fw-bold text-decoration-none" style="color: var(--gold);">Bilet Al &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="card card-custom h-100">
+                        <img src="https://images.unsplash.com/photo-1590073242678-70ee3fc28e8e?q=80&w=2021" class="card-img-top" alt="Atlantis">
+                        <div class="card-body">
+                            <h4 class="fw-bold">Atlantis The Palm</h4>
+                            <p class="text-muted small">Palma adasının tacı olan bu otel nəhəng akvariumu və su parkı ilə ailəvi istirahətin mərkəzidir. Burada dəniz altındakı otaqlarda qala bilərsiniz.</p>
+                            <a href="https://www.visitdubai.com/en/places-to-visit/atlantis-the-palm?gclsrc=aw.ds&gad_source=1&gad_campaignid=20275737992&gbraid=0AAAAADBwwLe8euO-ytPHzK9t4PetLGXXF&gclid=CjwKCAiAzOXMBhASEiwAe14SaUgYkNfwUUodZMlHxCkx1iwN8TlIsY1cXB_lveOGlSN8zoLqO9UaEhoCU1AQAvD_BwE" class="text-gold fw-bold text-decoration-none" style="color: var(--gold);">Kəşf Et &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="wealth" class="wealth-banner text-center">
+        <div class="container">
+            <h2 class="mb-5 text-uppercase tracking-widest" style="color: var(--gold);">Rəqəmlərlə Dubay Zənginliyi</h2>
+            <div class="row g-4">
+                <div class="col-md-3 stat-box">
+                    <h2 class="display-4 fw-bold text-white">1000+</h2>
+                    <p class="text-white">Göy dənən bina</p>
+                </div>
+                <div class="col-md-3 stat-box">
+                    <h2 class="display-4 fw-bold text-white">$110B</h2>
+                    <p class="text-white">İllik Turizm Gəliri</p>
+                </div>
+                <div class="col-md-3 stat-box">
+                    <h2 class="display-4 fw-bold text-white">70+</h2>
+                    <p class="text-white">Alış-veriş Mərkəzi</p>
+                </div>
+                <div class="col-md-3 stat-box">
+                    <h2 class="display-4 fw-bold text-white">#1</h2>
+                    <p class="text-white">Təhlükəsizlik Reytinqi</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="py-5 container">
+        <div class="section-title">
+            <h2>Tez-tez Verilən Suallar</h2>
+        </div>
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <div class="accordion accordion-flush shadow-sm" id="dubaiFaq">
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#q1">
+                                Dubayda yaşamaq çox bahalıdır?
+                            </button>
+                        </h2>
+                        <div id="q1" class="accordion-collapse collapse" data-bs-parent="#dubaiFaq">
+                            <div class="accordion-body text-muted">
+                                Dubay həm ultra-lüks, həm də büdcəli həyat tərzi təklif edir. Lakin dünya reytinqlərində yaşayış xərcləri London və Nyu-York ilə müqayisə oluna bilər. Üstünlüyü vergi ödənişlərinin olmamasıdır.
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#q2">
+                                Vizasız getmək olar?
+                            </button>
+                        </h2>
+                        <div id="q2" class="accordion-collapse collapse" data-bs-parent="#dubaiFaq">
+                            <div class="accordion-body text-muted">
+                                Azərbaycan vətəndaşları üçün BƏƏ-yə viza rejimi sadələşdirilib və 90 günə qədər vizasız qalmaq mümkündür.
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#q3">
+                                Polislər həqiqətən Lamborghini sürür?
+                            </button>
+                        </h2>
+                        <div id="q3" class="accordion-collapse collapse" data-bs-parent="#dubaiFaq">
+                            <div class="accordion-body text-muted">
+                                Bəli! Dubay Polisi dünyanın ən sürətli avtoparkına malikdir (Bugatti, Lamborghini, Ferrari). Bu, daha çox turistik bir imic və şəhərin təhlükəsizlik gücünü göstərmək üçündür.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="location" class="py-5 bg-white">
+        <div class="container">
+            <div class="section-title text-center mb-5">
+                <h2>Bizi Tapın</h2>
+                <p class="text-muted">Dubayın qəlbində, lüksün mərkəzindəyik</p>
+            </div>
+            
+            <div class="row g-0 shadow-lg rounded overflow-hidden">
+                <div class="col-lg-8">
+                    <div class="ratio ratio-21x9" style="height: 450px;">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d12156.11543546614!2d49.884292987158204!3d40.386053!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40307d8144e08d71%3A0xbdfda3ce222b3ed3!2sASPA%20Education%20Center!5e0!3m2!1sen!2saz!4v1771625400202!5m2!1sen!2saz" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 bg-dark text-white p-5 d-flex flex-column justify-content-center">
+                    <h3 class="mb-4 text-gold" style="color: #c5a059;">Əlaqə</h3>
+                    <div class="mb-3">
+                        <p class="mb-1 fw-bold text-uppercase small text-secondary">Ünvan:</p>
+                        <p>Sheikh Mohammed bin Rashid Blvd, Downtown Dubai</p>
+                    </div>
+                    <div class="mb-3">
+                        <p class="mb-1 fw-bold text-uppercase small text-secondary">Telefon:</p>
+                        <p>+994 50 776 56 21</p>
+                    </div>
+                    <div class="mb-3">
+                        <p class="mb-1 fw-bold text-uppercase small text-secondary">E-poçt:</p>
+                        <p>info@dubaipalladium.com</p>
+                    </div>
+                    <div class="mt-4">
+                        <a href="https://goo.gl/maps/xyz" target="_blank" class="btn btn-outline-warning w-100">Yol xəritəsini aç</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="text-center">
+        <div class="container">
+            <h2 class="text-white mb-4">DUBAI PLATINUM EXPERIENCE</h2>
+            <p class="mb-4">Bizimlə əlaqə saxlayaraq fərdi tur paketlərinizi sifariş edə bilərsiniz.</p>
+            <div class="social-icons mb-4">
+                <a href="https://www.facebook.com/profile.php?id=61588492051417" class="btn btn-outline-warning mx-2">FB</a>
+                <a href="https://www.instagram.com/uchihaa_klan/" class="btn btn-outline-warning mx-2">IG</a>
+                <a href="https://www.linkedin.com/in/ayhan-turaloglu-a876b23b2/" class="btn btn-outline-warning mx-2">LI</a>
+            </div>
+            <hr class="bg-secondary">
+            <p class="small">&copy; 2026 Dubai Luxury Portal. Bütün hüquqlar qorunur.</p>
+        </div>
+    </footer>
+    
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
